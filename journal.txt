@@ -1,0 +1,4 @@
+& C:/Users/ruthu/AppData/Local/Programs/Python/Python314/python.exe c:/Users/ruthu/OneDrive/Desktop/DS_AI_Internship/Day_7/pyth.py - learns Machine Learning
+ruthu - learns machine learning
+preethi - join swimming class
+ramya - learn to code java
